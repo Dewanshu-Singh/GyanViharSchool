@@ -1,0 +1,23 @@
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+*.local
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Unused local raw/archive images (prevents 68MB+ GitHub push bloat)
+public/images/
+
